@@ -1,5 +1,5 @@
 
-## **Proyecto App**
+## **Proyecto: Tutorial MISO**
 
 ---
 
@@ -10,7 +10,7 @@
 | **Nombre** | **Correo** |
 | --- | --- |
 | Carlos Arturo Castro Vásquez | <ca.castrov12@uniandes.edu.co>
-| Victor Forero | <v.forero@uniandes.edu.co>
+
 
 
 
